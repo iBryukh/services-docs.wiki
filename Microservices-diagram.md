@@ -1,0 +1,1 @@
+![Microservices diagram image](https://github.com/iBryukh/services-docs/blob/master/Microservices-diagram.png)
