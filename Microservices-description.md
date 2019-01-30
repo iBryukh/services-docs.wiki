@@ -77,14 +77,7 @@
 
 ## Notification service
 `This service`
-- Wait for and "important" information from Device service MQ and whether it got a notification, service have to send it to users by email or sms\messengers, which subscribed for notifications. 
-
-`Maybe, but not yet`
-- This service will write information in MQ for applications, which could subscribe for updates and make some notifications to users.
-
-`Questions`
-
-- *Could we make notifications for applications?*
+- Wait for"important" information from Device service MQ and whether it got a notification, service has to send it to users by email or sms\messengers, which subscribed for notifications. 
 
 `Have to think about`
 
