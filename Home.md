@@ -1,1 +1,6 @@
-Welcome to the services-docs wiki!
+# Welcome to the services-docs wiki!
+
+Here you can see:
+
+- [Microservices description](https://github.com/iBryukh/services-docs/wiki/Microservices-description)
+- [Microservices diagram](https://github.com/iBryukh/services-docs/wiki/Microservices-diagram)
