@@ -48,9 +48,9 @@
   - Role
     
     `Role values`
-    - Admin (Optional, can be more than 1, God, can remove\add sensors or devices)
+    - Admin (Mandatory, can be more than 1, God, can remove\add sensors or devices)
     - Family member (Can change states of sensors\devices)
-    - Observer (Read only access, e.g. for security)
+    - Observer (Read-only access, e.g. for security)
 
 `Authentication provided by`
 - Google account
