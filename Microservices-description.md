@@ -8,7 +8,7 @@
 
 ## Config service
 `Contains`
-- Services for cofigurations
+- Services configurations
 
 ## Util service
 `Contains`
