@@ -7,41 +7,46 @@
 - Tracing
 
 ## Config service
-`Contains`
-- Services configurations
+`Contains configurations of`
+- Gateway service
+- User service
+- Authentication service
+- Device service
+- Notification service
 
 ## Util service
-`Contains`
-- Parent pom
-- Transfer objects
+Passive service, will not interact wit another services.
+
+It is container for `Data Transfer Objects` and parent `pom.xml`. 
+
+`Contains Transfer objects for`
+- User service
+- Device service
+
+`Contains parent pom for`
+- User service
+- Authentication service
+- Device service
+- Notification service
+- Gateway service
 
 ## Authentication service
 `Responsible for`
-- Receiving and saving credentials from Gateway
-- Can be asked about user credentials from user or device service
+- Receiving and containing credentials from Gateway
+- Can be asked about user credentials from user or device service by REST API to verify authentication or authorization correctness.
 
 ## User service
-`From user service user can`
-- Get an access into profile
-- Change devices states
-- Add new device
-- Subscribe for notifications by e-mail and sms
-
-`This service responsible for`
-- User authorization
-- Device state changing
-- Device registration
-  
-*All requests connected with devices user service will delegate to **Device service***
+`Responsible for`
+- Containing user information in DB
+- Registering new devices **1\***
+- Devices states changing **1\***
+- Subscribing for notifications by e-mail and sms **2\***
 
 `User entity has`
 
 - Id
 - Name
-- E-mail or Phone number
- 
-`or`
-- Specific information about google account
+- E-mail or Phone number `or` Specific information about google account
 - Password
 - Role (list of roles) :
   - Device ID
@@ -67,19 +72,29 @@
 - Phone number
 - E-mail
 
-`Also we will use for UI`
-- User Name
-
 ## Device service
 `Responsible for`
 - Device registration
-- Writing devices data in MQ
+- Device information receiving 
+- Notifications sending **2\***
 
 ## Notification service
-`This service`
-- Wait for"important" information from Device service MQ and whether it got a notification, service has to send it to users by email or sms\messengers, which subscribed for notifications. 
+`Responsible for`
+- Notification sending
 
-`Have to think about`
+`Notification has`
 
-- Databases models for concrete subject area
-- Concrete specification and application scenario
+- Type
+- Template
+- Chanel
+
+
+## Additional information
+
+`Questions`
+- Who is responsible for subject area concretization?
+- Who is responsible for providing application scenario?
+
+**1\*** *By delegating to Device service*
+
+**2\*** *By delegating to Notification service*
