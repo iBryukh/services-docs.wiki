@@ -91,10 +91,6 @@ It is container for `Data Transfer Objects` and parent `pom.xml`.
 
 ## Additional information
 
-`Questions`
-- Who is responsible for subject area concretization?
-- Who is responsible for providing application scenario?
-
 **1\*** *By delegating to Device service*
 
 **2\*** *By delegating to Notification service*
