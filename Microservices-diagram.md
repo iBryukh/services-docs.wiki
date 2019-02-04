@@ -4,3 +4,8 @@
 * Green straight line = public connection with the external world
 * Red straight line = private connection between services for requests or "subscription triggers" processing
 * Orange intermittent line = private connection between services, which does not depend on user requests
+
+*Message Queue communication explanation:*
+* [PUB] = Publish acess only
+* [SUB] = Subscribe access only
+* No identifications = Publish and subscribe access
