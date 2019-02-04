@@ -30,11 +30,6 @@ It is container for `Data Transfer Objects` and parent `pom.xml`.
 - Notification service
 - Gateway service
 
-## Authentication service
-`Responsible for`
-- Receiving and containing credentials from Gateway
-- Can be asked about user credentials from user or device service by REST API to verify authentication or authorization correctness.
-
 ## User service
 `Responsible for`
 - Containing user information in DB
