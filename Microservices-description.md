@@ -3,8 +3,10 @@
 ## Gateway service
 `Responsible for`
 - Authentication
-- Logging
-- Tracing
+- Request routing
+
+## Log service
+- Receive and store logs from services
 
 ## Config service
 `Contains configurations of`
