@@ -1,4 +1,4 @@
-![Microservices diagram image](https://github.com/iBryukh/services-docs/blob/master/Microservices-diagram.png)
+![Microservices diagram image](https://github.com/iBryukh/services-docs/blob/master/Microservices-diagram-v3.png)
 * Green color = public
 * Red color = private
 * Green straight line = public connection with the external world
