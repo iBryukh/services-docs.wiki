@@ -5,7 +5,7 @@
    - *Mandatory for each device*
    - *Can be more than 1*
    - *Can read information and create\update\remove devices\sensors*
-2. Name: **User**, Access level: **medium** *Can edit states of sensors\devices*
+2. Name: **User**, Access level: **medium**
    - *Optional*
    - *Can be more than 1*
    - *Can read information, update devices\sensors states. E.g. open the door.*
