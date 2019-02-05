@@ -17,17 +17,17 @@
 - Notification service
 
 ## Util service
-Passive service, will not interact wit another services.
+Passive service, will not interact with other services.
 
-It is container for `Data Transfer Objects` and parent `pom.xml`. 
+It is a container for `Data Transfer Objects` and parent `pom.xml`. 
 
-`Contains Transfer objects for`
+`Model for`
 - User service
 - Device service
 
 `Contains parent pom for`
 - User service
-- Authentication service
+- Log service
 - Device service
 - Notification service
 - Gateway service
@@ -35,9 +35,7 @@ It is container for `Data Transfer Objects` and parent `pom.xml`.
 ## User service
 `Responsible for`
 - Containing user information in DB
-- Registering new devices **1\***
-- Devices states changing **1\***
-- Subscribing for notifications by e-mail and sms **2\***
+- Subscribing for notifications by e-mail and SMS **2\***
 
 `User entity has`
 
@@ -72,12 +70,12 @@ It is container for `Data Transfer Objects` and parent `pom.xml`.
 ## Device service
 `Responsible for`
 - Device registration
-- Device information receiving 
+- Device information processing and receiving
 - Notifications sending **2\***
 
 ## Notification service
 `Responsible for`
-- Notification sending
+- Notification sending notifications
 
 `Notification has`
 
