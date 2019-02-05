@@ -5,16 +5,17 @@
    - *Mandatory for each device*
    - *Can be more than 1*
    - *Can read information and create\update\remove devices\sensors*
+   - *green access level*
 2. Name: **Neighbour**, Access level: **green**
    - *Optional*
    - *Can be more than 1*
    - *Can change sensors state, e.g. open the door, turn off light, etc.*
-   - *Medium access level*
+   - *blue access level*
 3. Name: **Observer**, Access level: **blue**
    - *Optional*
    - *Can be more than 1*
    - *Can read event history*
-   - *Low acces level*
+   - *white acces level*
 4. Name: **Weak observer**, Access level: **white**
    - *Optional*
    - *Can be more than 1*
