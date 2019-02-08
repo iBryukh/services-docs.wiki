@@ -38,3 +38,12 @@ ___
 - Security can **subscribe** for specific events and receive a notification when one of this events happened.
 - Security can **subscribe** for notification for period of time.
 - Security can **unsubscribe** from notification for period of time.
+
+# Project estimated technologies
+
+- Spring boot
+- PostgreSQL
+- Hibernate
+- Spring Security
+- OAuth2
+- ActiveMQ
