@@ -22,3 +22,16 @@
    - *Notification access only*
 ## Notification 
 Departure time - time when notification should be sent.
+
+## User
+- **name** length no more than 255 characters
+- **password** minimum 6 character
+
+## Device
+- **name** length no more than 255 characters
+
+## Notification
+### Templates
+### Channels
+
+## Log
