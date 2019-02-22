@@ -41,9 +41,8 @@ ___
 
 # Project estimated technologies
 
-- Spring boot
-- PostgreSQL
+- PostgreSQL 10.7
 - Hibernate
-- Spring Security
+- Spring Security 
 - OAuth2
 - ActiveMQ
