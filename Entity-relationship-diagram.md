@@ -1,4 +1,4 @@
-![ER diagram](https://github.com/iBryukh/services-docs/blob/master/Entity-relationship-diagram-v1.png)
+![ER diagram](https://github.com/iBryukh/services-docs/blob/master/Entity-Relationship-Diagram-v2.png)
 ## Role
 ### Role types:
 1. Name: **Admin**
