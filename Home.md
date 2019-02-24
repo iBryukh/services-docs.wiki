@@ -4,7 +4,7 @@
 
 - [Microservices description](https://github.com/iBryukh/services-docs/wiki/Microservices-description)
 - [Microservices diagram](https://github.com/iBryukh/services-docs/wiki/Microservices-diagram)
-- [ER diagram](https://github.com/iBryukh/services-docs/wiki/Entity-relationship-diagram)
+- [Database diagrams](https://github.com/iBryukh/services-docs/wiki/Database-diagrams)
 - [Specification](https://github.com/iBryukh/services-docs/wiki/Specification)
 
 ## Sources
