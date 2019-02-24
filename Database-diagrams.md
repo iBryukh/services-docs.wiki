@@ -1,4 +1,8 @@
+## Entity Relationship model
 ![ER diagram](https://github.com/iBryukh/services-docs/blob/master/Entity-Relationship-Diagram-v2.png)
+
+## Relational model
+![Relational model](https://github.com/iBryukh/services-docs/blob/master/Relational-model-v1.png)
 ## Role
 ### Role types:
 1. Name: **Admin**
