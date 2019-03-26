@@ -17,7 +17,6 @@
    - *Optional*
    - *Can be more than 1*
    - *Can read event history*
-   - *white acces level*
 3. Name: **Weak observer**
    - *Optional*
    - *Can be more than 1*
