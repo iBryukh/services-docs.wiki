@@ -9,12 +9,10 @@
    - *Mandatory for each device*
    - *Can be more than 1*
    - *Can read information and create\update\remove devices\sensors*
-   - *green access level*
 1. Name: **Neighbour**
    - *Optional*
    - *Can be more than 1*
    - *Can change sensors state, e.g. open the door, turn off light, etc.*
-   - *blue access level*
 2. Name: **Observer**
    - *Optional*
    - *Can be more than 1*
