@@ -9,7 +9,7 @@
    - *Mandatory for each device*
    - *Can be more than 1*
    - *Can read information and create\update\remove devices\sensors*
-1. Name: **Neighbour**
+1. Name: **Neighbor**
    - *Optional*
    - *Can be more than 1*
    - *Can change sensors state, e.g. open the door, turn off light, etc.*
