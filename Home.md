@@ -12,6 +12,7 @@
 - [Gateway service](https://github.com/iBryukh/gateway-service)
 - [User service](https://github.com/iBryukh/user-service)
 - [Device service](https://github.com/iBryukh/device-service)
+- [Authentication service](https://github.com/iBryukh/auth-service)
 - [Notification service](https://github.com/iBryukh/notification-service)
 - [Config service](https://github.com/iBryukh/config-service)
 - [Config properties](https://github.com/iBryukh/config-properties)
