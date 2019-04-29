@@ -10,4 +10,4 @@
 *Message Queue communication explanation:*
 * [PUB] = Publish acess only
 * [SUB] = Subscribe access only
-* No identifications = Publish and subscribe access
+* No identifiers = Publish and subscribe access
